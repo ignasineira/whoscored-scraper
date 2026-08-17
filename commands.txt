@@ -1,0 +1,10 @@
+streamlit run dashboard/app.py
+
+Para revisar estado rápido:
+python3 main.py report-status
+
+
+python3 -m pip install -r requirements.txt
+python3 -m streamlit run dashboard/app.py
+
+.venv/bin/streamlit run dashboard/app.py

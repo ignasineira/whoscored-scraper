@@ -1,0 +1,199 @@
+{
+  "delay_min": 3.0,
+  "delay_max": 5.0,
+  "discovery_delay": 0.8,
+  "seeds": [
+    {
+      "name": "champions_league_2025_2026",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/regions/250/tournaments/12/seasons/10903/stages/24796/show/europe-champions-league-2025-2026",
+      "limit": 189,
+      "output_dir": "data/raw_html_batch/champions_league_2025_2026",
+      "cooldown_after_seed": 12.0
+    },
+    {
+      "name": "premier_league_2025_2026",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/regions/252/tournaments/2/seasons/10743/stages/24533/show/england-premier-league-2025-2026",
+      "limit": 380,
+      "output_dir": "data/raw_html_batch/premier_league_2025_2026",
+      "cooldown_after_seed": 12.0
+    },
+    {
+      "name": "laliga_2025_2026",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/regions/206/tournaments/4/seasons/10803/stages/24622/show/spain-laliga-2025-2026",
+      "limit": 380,
+      "output_dir": "data/raw_html_batch/laliga_2025_2026",
+      "cooldown_after_seed": 12.0
+    },
+    {
+      "name": "bundesliga_2025_2026",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/regions/81/tournaments/3/seasons/10720/stages/24478/show/germany-bundesliga-2025-2026",
+      "limit": 306,
+      "output_dir": "data/raw_html_batch/bundesliga_2025_2026",
+      "cooldown_after_seed": 12.0
+    },
+    {
+      "name": "serie_a_2025_2026",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/regions/108/tournaments/5/seasons/10732/stages/24500/show/italy-serie-a-2025-2026",
+      "limit": 380,
+      "output_dir": "data/raw_html_batch/serie_a_2025_2026",
+      "cooldown_after_seed": 12.0
+    },
+    {
+      "name": "ligue_1_2025_2026",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/regions/74/tournaments/22/seasons/10792/stages/24609/show/france-ligue-1-2025-2026",
+      "limit": 306,
+      "output_dir": "data/raw_html_batch/ligue_1_2025_2026",
+      "cooldown_after_seed": 12.0
+    },
+    {
+      "name": "champions_league_2024_2025",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/Regions/250/Tournaments/12/Seasons/10456/europe-champions-league",
+      "limit": 189,
+      "output_dir": "data/raw_html_batch/champions_league_2024_2025",
+      "cooldown_after_seed": 12.0
+    },
+    {
+      "name": "premier_league_2024_2025",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/Regions/252/Tournaments/2/Seasons/10316/england-premier-league",
+      "limit": 380,
+      "output_dir": "data/raw_html_batch/premier_league_2024_2025",
+      "cooldown_after_seed": 12.0
+    },
+    {
+      "name": "laliga_2024_2025",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/Regions/206/Tournaments/4/Seasons/10317/spain-laliga",
+      "limit": 380,
+      "output_dir": "data/raw_html_batch/laliga_2024_2025",
+      "cooldown_after_seed": 12.0
+    },
+    {
+      "name": "bundesliga_2024_2025",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/Regions/81/Tournaments/3/Seasons/10365/germany-bundesliga",
+      "limit": 306,
+      "output_dir": "data/raw_html_batch/bundesliga_2024_2025",
+      "cooldown_after_seed": 12.0
+    },
+    {
+      "name": "serie_a_2024_2025",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/Regions/108/Tournaments/5/Seasons/10375/italy-serie-a",
+      "limit": 380,
+      "output_dir": "data/raw_html_batch/serie_a_2024_2025",
+      "cooldown_after_seed": 12.0
+    },
+    {
+      "name": "ligue_1_2024_2025",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/Regions/74/Tournaments/22/Seasons/10329/france-ligue-1",
+      "limit": 306,
+      "output_dir": "data/raw_html_batch/ligue_1_2024_2025",
+      "cooldown_after_seed": 12.0
+    },
+    {
+      "name": "champions_league_2023_2024",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/Regions/250/Tournaments/12/Seasons/9664/europe-champions-league",
+      "limit": 160,
+      "output_dir": "data/raw_html_batch/champions_league_2023_2024",
+      "cooldown_after_seed": 12.0
+    },
+    {
+      "name": "premier_league_2023_2024",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/Regions/252/Tournaments/2/Seasons/9618/england-premier-league",
+      "limit": 380,
+      "output_dir": "data/raw_html_batch/premier_league_2023_2024",
+      "cooldown_after_seed": 12.0
+    },
+    {
+      "name": "laliga_2023_2024",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/Regions/206/Tournaments/4/Seasons/9682/spain-laliga",
+      "limit": 380,
+      "output_dir": "data/raw_html_batch/laliga_2023_2024",
+      "cooldown_after_seed": 12.0
+    },
+    {
+      "name": "bundesliga_2023_2024",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/Regions/81/Tournaments/3/Seasons/9649/germany-bundesliga",
+      "limit": 306,
+      "output_dir": "data/raw_html_batch/bundesliga_2023_2024",
+      "cooldown_after_seed": 12.0
+    },
+    {
+      "name": "serie_a_2023_2024",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/Regions/108/Tournaments/5/Seasons/9659/italy-serie-a",
+      "limit": 380,
+      "output_dir": "data/raw_html_batch/serie_a_2023_2024",
+      "cooldown_after_seed": 12.0
+    },
+    {
+      "name": "ligue_1_2023_2024",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/Regions/74/Tournaments/22/Seasons/9635/france-ligue-1",
+      "limit": 306,
+      "output_dir": "data/raw_html_batch/ligue_1_2023_2024",
+      "cooldown_after_seed": 12.0
+    },
+    {
+      "name": "euro_2016",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/Regions/247/Tournaments/124/Seasons/4246/international-european-championship",
+      "limit": 31,
+      "output_dir": "data/raw_html_batch/euro2016",
+      "cooldown_after_seed": 10.0
+    },
+    {
+      "name": "euro_2020",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/Regions/247/Tournaments/124/Seasons/7329/international-european-championship",
+      "limit": 21,
+      "output_dir": "data/raw_html_batch/euro2020",
+      "cooldown_after_seed": 10.0
+    },
+    {
+      "name": "euro_2012",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/Regions/247/Tournaments/124/Seasons/3164/international-european-championship",
+      "limit": 21,
+      "output_dir": "data/raw_html_batch/euro2012",
+      "cooldown_after_seed": 10.0
+    },
+    {
+      "name": "euro_2024",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/Regions/247/Tournaments/124/Seasons/9299/international-european-championship",
+      "limit": 19,
+      "output_dir": "data/raw_html_batch/euro2024",
+      "cooldown_after_seed": 10.0
+    },
+    {
+      "name": "copa_america_2021",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/Regions/247/Tournaments/94/Seasons/7365/international-copa-america",
+      "limit": 16,
+      "output_dir": "data/raw_html_batch/copa_america_2021",
+      "cooldown_after_seed": 10.0
+    },
+    {
+      "name": "world_cup_2026",
+      "enabled": true,
+      "seed_url": "https://www.whoscored.com/Regions/247/Tournaments/36/Seasons/8621/international-fifa-world-cup",
+      "limit": 34,
+      "output_dir": "data/raw_html_batch/world_cup_2026",
+      "cooldown_after_seed": 10.0
+    }
+  ]
+}
